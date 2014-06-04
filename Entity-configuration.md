@@ -169,5 +169,22 @@ Entity<Customer>.SetKey(c => c.CustomerId);
 
 ***
 
+#### Entity name
+It used to display a friendly name of entity.
+
+If not set Ilaro.Admin try determine singular and plural name.
+
+_Attribute:_
+```C#
+[Verbose(Singular = "Customer", Plural = "Customers")]
+public class Customer
+```
+_Fluent:_
+```C#
+Entity<Customer>.Add().SetDisplayName("Customer", "Customers");
+```
+
+***
+
 #### Validation
 Validation can only be setted by attributes. It is a default ASP MVC validation.
