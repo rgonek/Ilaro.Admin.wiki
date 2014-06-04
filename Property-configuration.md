@@ -20,3 +20,54 @@ _Fluent:_
 ```C#
 PropertyOf<Customer>.Configure(c => c.CompanyName).SetColumnName("CompanyName");
 ```
+
+***
+
+#### On delete
+_Attribute:_
+```C#
+[OnDelete(DeleteOption.SetNull)]
+public ICollection<Order> Orders { get; set; }
+```
+_Fluent:_
+```C#
+PropertyOf<Customer>.Configure(c => c.Orders).OnDelete(DeleteOption.CascadeDelete)
+```
+
+***
+
+#### Primary key
+_Attribute:_
+```C#
+[Key]
+public string CustomerId { get; set; }
+```
+_Fluent:_
+```C#
+PropertyOf<Customer>.Configure(c => c.CustomerId).IsKey()
+```
+
+***
+
+#### Display name
+_Attribute:_
+```C#
+[Display(Name = "Company")]
+public string CompanyName { get; set; }
+```
+_Fluent:_
+```C#
+PropertyOf<Customer>.Configure(c => c.CompanyName).SetDisplayName("Company")
+```
+
+***
+
+#### Templates
+_Attribute:_
+```C#
+
+```
+_Fluent:_
+```C#
+
+```
