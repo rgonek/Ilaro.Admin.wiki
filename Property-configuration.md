@@ -1,0 +1,1 @@
+Like for entity, for property configuration you can use attributes or fluent configuration.
