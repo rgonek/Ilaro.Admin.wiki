@@ -1,4 +1,4 @@
-To configure entity you can you attributes or fluent configurator.
+To configure entity you can use attributes or fluent configurator.
 
 In most cases I try using a existing attributes used by Entity Framework.
 
@@ -166,3 +166,8 @@ _Fluent:_
 ```C#
 Entity<Customer>.SetKey(c => c.CustomerId);
 ```
+
+***
+
+#### Validation
+Validation can only be setted by attributes. It is a default ASP MVC validation.
