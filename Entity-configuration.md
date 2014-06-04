@@ -2,14 +2,14 @@ To configure entity you can you attributes or fluent configurator.
 
 In most cases I try using a existing attributes used by Entity Framework.
 
-#### Adding entity to Ilaro.Admin.
+#### Adding entity to Ilaro.Admin
 ```C#
 Entity<Customer>.Add();
 ```
 
 ***
 
-#### Setting SQL table name.
+#### SQL table name
 By default table name is a plural name of entity.
 
 > Customer => Customers
@@ -30,7 +30,7 @@ Entity<Customer>.Add().SetTableName("Customers", "dbo");
 
 ***
 
-#### Setting columns.
+#### Columns
 By default is displaying all properties.
 
 _Attribute:_
@@ -47,7 +47,7 @@ Entity<Customer>.Add().SetColumns(c => c.CompanyName, c => c.ContactName, ...);
 
 ***
 
-#### Setting search properties.
+#### Search properties
 By default search are executed on all string and numeric properties.
 
 _Attribute:_
@@ -64,7 +64,7 @@ Entity<Customer>.Add().SetSearchProperties(c => c.CompanyName, c => c.ContactNam
 
 ***
 
-#### Setting properties group.
+#### Properties group
 Properties group are used in create or edit form. Properties are displaying in groups.
 
 By default properties groups are empty.
@@ -97,7 +97,7 @@ Entity<Customer>.Add()
 
 ***
 
-#### Display name of entity record.
+#### Display name of entity record
 On create or edit form we want to see a list of foreign records, or on delete page we want to see what we could delete if we perform action. Off course we want to display a nice name for each record and to do tha we have a few options. Options are described from highest priority to lowest priority.
 
 1. Display format.
@@ -151,4 +151,18 @@ On create or edit form we want to see a list of foreign records, or on delete pa
 
 ***
 
-#### asdsa
+#### Primary key
+_Attribute:_
+ 
+To set a primary key for entity you need add a attribute to property not to entity.
+```C#
+public class Customer
+{
+      [Key]
+      public string CustomerId { get; set; }
+}
+```
+_Fluent:_
+```C#
+Entity<Customer>.SetKey(c => c.CustomerId);
+```
