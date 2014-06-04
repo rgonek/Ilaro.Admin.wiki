@@ -4,7 +4,7 @@ Like for entity, for property configuration you can use attributes or fluent con
 _Fluent:_
 ```C#
 Entity<Customer>.Add()
-        .ConfigureProperty(Property<Customer>.Configure(c => c.CompanyName))
+        .ConfigureProperty(PropertyOf<Customer>.Configure(c => c.CompanyName))
 ```
 And now you ready to configure a CompanyName property.
 
@@ -18,6 +18,5 @@ public string CompanyName { get; set; }
 ```
 _Fluent:_
 ```C#
-Entity<Customer>.Add()
-        .ConfigureProperty(Property<Customer>.Configure(c => c.CompanyName).SetColumnName("CompanyName"))
+PropertyOf<Customer>.Configure(c => c.CompanyName).SetColumnName("CompanyName");
 ```
