@@ -63,6 +63,26 @@ PropertyOf<Customer>.Configure(c => c.CompanyName).SetDisplayName("Company")
 ***
 
 #### Templates
+Templates are automatically determined based on property type.
+
+But you can change template. You can create own custom template and pass their name to Ilaro.Admin.
+
+You can also override existing partial view,
+_Attribute:_
+```C#
+[Template(DisplayTemplate = Templates.Display.Html, EditorTemplate = Templates.Editor.Html)]
+public string Address { get; set; }
+```
+_Fluent:_
+```C#
+PropertyOf<Customer>.Configure(c => c.CompanyName)
+      .SetDisplayTemplate(Templates.Display.Html)
+      .SetEditorTemplate(Templates.Editor.Html)
+```
+
+***
+
+#### Image
 _Attribute:_
 ```C#
 
