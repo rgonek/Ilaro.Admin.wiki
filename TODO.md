@@ -52,6 +52,7 @@
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] Bundling
    - [ ] Remove ImageResizer dependency
+   - [ ] IEntityFilters should be initialized by factory
 - [ ] Daily (at least) recreate db in demo page
 
 Explanation:
