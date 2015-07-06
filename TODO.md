@@ -40,7 +40,7 @@
 - [ ] Composite keys
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Entity validation
-- [ ] Code is almost untested, but should be
+- [ ] **Code is almost untested, but should be**
 - [ ] Disable editing primary key
 - [ ] ?Maybe we can get some interesting infos from db schema?
 - [ ] Refactor
@@ -53,3 +53,8 @@
    - [ ] Bundling
    - [ ] Remove ImageResizer dependency
 - [ ] Daily (at least) recreate db in demo page
+
+Explanation:
+- [x] task => done
+- [ ] **task** => work in progress
+- [x] _task_ => partially done, there might be some issues
