@@ -48,7 +48,7 @@
    - [ ] Move logic from EntityController to EntityService
    - [ ] Completely remove Massive (there are only read methods left)
    - [x] IEntityFilters should generate sql with parameters
-   - [ ] Get rid of all inline values from sqls
+   - [x] Get rid of all inline values from sqls
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] Bundling
    - [ ] Remove ImageResizer dependency
