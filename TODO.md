@@ -67,6 +67,7 @@
    - [ ] Remove ImageResizer dependency
    - [ ] IEntityFilters should be initialized by factory
    - [ ] Column names should always be decorated with '[]'
+   - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
 
 Explanation:
 - [x] task => done
