@@ -41,7 +41,19 @@
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Entity validation
 - [ ] **Code is almost untested, but should be**
+   - [x] Filters
+   - [ ] **RecordsSource**
+      - [ ] **Filtering**
+      - [ ] Ordering
+      - [ ] Paging
+      - [ ] Searching
+      - [ ] Determine display value
+   - [ ] RecordsCreator
+   - [ ] RecordsUpdater
+   - [ ] RecordsDeleter
 - [ ] Disable editing primary key
+- [ ] Daily (at least) recreate db in demo page
+- [ ] Ajax (v2)
 - [ ] ?Maybe we can get some interesting infos from db schema?
 - [ ] Refactor
    - [ ] Move entity.ClearPropertiesValues() to ActionFilterAttribute
@@ -53,9 +65,8 @@
    - [ ] Bundling
    - [ ] Remove ImageResizer dependency
    - [ ] IEntityFilters should be initialized by factory
-- [ ] Daily (at least) recreate db in demo page
 
 Explanation:
 - [x] task => done
 - [ ] **task** => work in progress
-- [x] _task_ => partially done, there might be some issues
+- [x] **task** => partially done, there might be some issues
