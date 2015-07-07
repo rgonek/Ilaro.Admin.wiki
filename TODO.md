@@ -66,6 +66,7 @@
    - [ ] Bundling
    - [ ] Remove ImageResizer dependency
    - [ ] IEntityFilters should be initialized by factory
+   - [ ] Column names should always be decorated with '[]'
 
 Explanation:
 - [x] task => done
