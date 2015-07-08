@@ -45,8 +45,8 @@
    - [x] Filters
    - [ ] **RecordsSource**
       - [x] Filtering
-      - [ ] **Ordering**
-      - [ ] Paging
+      - [x] Ordering
+      - [ ] **Paging**
       - [ ] Searching
       - [ ] Determine display value
    - [ ] RecordsCreator
