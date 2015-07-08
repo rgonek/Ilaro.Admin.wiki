@@ -47,8 +47,8 @@
       - [x] Filtering
       - [x] Ordering
       - [x] Paging
-      - [ ] **Searching**
-      - [ ] GetRecord
+      - [x] Searching
+      - [ ] **GetRecord**
       - [ ] GetEntityWithData
       - [ ] Determine display value
    - [ ] RecordsCreator
