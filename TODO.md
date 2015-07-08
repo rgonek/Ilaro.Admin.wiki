@@ -11,14 +11,14 @@
 - [ ] Views
    - [ ] Better layout
    - [ ] Default sorting and filtering
-   - [ ] Changing visibility of columns
-   - [ ] Saving sortings, gilterings and etc. in cookie (as option)
+   - [ ] Changing visibility of columns (connected with saving views in cookie) _(v2)_
+   - [ ] Saving sortings, filterings and etc. in cookie (as option) _(v2)_
       - [ ] Ability to choose between saved views, for example "pending orders", "shipped orders"
-   - [ ] Wizard form
+   - [ ] Wizard form _(v2)_
    - [ ] More filters
       - [ ] Custom date range in DateTimeEntityFilter
    - [ ] Multi columns sorting
-   - [ ] Export data
+   - [ ] Export data _(v2)_
       - [ ] Formats
          - [ ] csv
          - [ ] excel
@@ -32,8 +32,9 @@
          - [ ] all
          - [ ] filtered
          - [ ] from current page
-   - [ ] Import data
-- [ ] Privileges (v2)
+   - [ ] Import data _(v2)_
+   - [ ] Ajax _(v2)_
+- [ ] Privileges _(v2)_
    - [ ] blocking access to some entities (or actions) depending on roles
 - [ ] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
 - [ ] Full text search
@@ -53,7 +54,6 @@
    - [ ] RecordsDeleter
 - [ ] Disable editing primary key
 - [ ] Daily (at least) recreate db in demo page
-- [ ] Ajax (v2)
 - [ ] ?Maybe we can get some interesting infos from db schema?
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Refactor
