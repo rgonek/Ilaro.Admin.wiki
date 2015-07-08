@@ -43,8 +43,8 @@
 - [ ] **Code is almost untested, but should be**
    - [x] Filters
    - [ ] **RecordsSource**
-      - [ ] **Filtering**
-      - [ ] Ordering
+      - [x] Filtering
+      - [ ] **Ordering**
       - [ ] Paging
       - [ ] Searching
       - [ ] Determine display value
