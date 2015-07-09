@@ -54,6 +54,7 @@
    - [x] DbCommandExecutor
    - [x] RecordsCreator
    - [x] **RecordsUpdater**
+      - [ ] Updating foreigns
    - [ ] RecordsDeleter
 - [ ] Disable editing primary key
 - [ ] Daily (at least) recreate db in demo page
