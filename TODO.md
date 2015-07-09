@@ -43,7 +43,7 @@
 - [ ] Entity validation
 - [ ] **Code is almost untested, but should be**
    - [x] Filters
-   - [ ] **RecordsSource**
+   - [x] RecordsSource
       - [x] Filtering
       - [x] Ordering
       - [x] Paging
