@@ -48,9 +48,9 @@
       - [x] Ordering
       - [x] Paging
       - [x] Searching
-      - [ ] **GetRecord**
-      - [ ] GetEntityWithData
-      - [ ] Determine display value
+      - [x] GetRecord
+      - [x] GetEntityWithData
+      - [ ] **Determine display value**
    - [ ] RecordsCreator
    - [ ] RecordsUpdater
    - [ ] RecordsDeleter
