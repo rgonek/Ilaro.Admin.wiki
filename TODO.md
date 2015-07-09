@@ -52,8 +52,8 @@
       - [x] GetEntityWithData
       - [x] Determine display value
    - [x] DbCommandExecutor
-   - [ ] **RecordsCreator**
-   - [ ] RecordsUpdater
+   - [x] RecordsCreator
+   - [ ] **RecordsUpdater**
    - [ ] RecordsDeleter
 - [ ] Disable editing primary key
 - [ ] Daily (at least) recreate db in demo page
