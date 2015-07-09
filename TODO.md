@@ -51,7 +51,8 @@
       - [x] GetRecord
       - [x] GetEntityWithData
       - [x] Determine display value
-   - [ ] **RecordsCreator**
+   - [ ] **DbCommandExecutor**
+   - [ ] RecordsCreator
    - [ ] RecordsUpdater
    - [ ] RecordsDeleter
 - [ ] Disable editing primary key
