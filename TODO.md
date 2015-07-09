@@ -53,7 +53,7 @@
       - [x] Determine display value
    - [x] DbCommandExecutor
    - [x] RecordsCreator
-   - [ ] **RecordsUpdater**
+   - [x] **RecordsUpdater**
    - [ ] RecordsDeleter
 - [ ] Disable editing primary key
 - [ ] Daily (at least) recreate db in demo page
