@@ -50,8 +50,8 @@
       - [x] Searching
       - [x] GetRecord
       - [x] GetEntityWithData
-      - [ ] **Determine display value**
-   - [ ] RecordsCreator
+      - [x] Determine display value
+   - [ ] **RecordsCreator**
    - [ ] RecordsUpdater
    - [ ] RecordsDeleter
 - [ ] Disable editing primary key
