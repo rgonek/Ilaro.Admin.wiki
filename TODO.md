@@ -53,9 +53,8 @@
       - [x] Determine display value
    - [x] DbCommandExecutor
    - [x] RecordsCreator
-   - [x] **RecordsUpdater**
-      - [ ] Updating foreigns
-   - [ ] RecordsDeleter
+   - [x] RecordsUpdater
+   - [ ] **RecordsDeleter**
 - [ ] Disable editing primary key
 - [ ] Daily (at least) recreate db in demo page
 - [ ] ?Maybe we can get some interesting infos from db schema?
