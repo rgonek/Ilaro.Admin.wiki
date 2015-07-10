@@ -62,7 +62,7 @@
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Refactor
    - [ ] Move entity.ClearPropertiesValues() to ActionFilterAttribute
-   - [ ] Move logic from EntityController to EntityService
+   - [ ] **Move logic from EntityController to EntityService**
    - [ ] Completely remove Massive (there are only read methods left)
    - [x] IEntityFilters should generate sql with parameters
    - [x] Get rid of all inline values from sqls
