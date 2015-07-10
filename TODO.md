@@ -54,7 +54,8 @@
    - [x] DbCommandExecutor
    - [x] RecordsCreator
    - [x] RecordsUpdater
-   - [ ] **RecordsDeleter**
+   - [ ] RecordsHierarchy
+   - [ ] RecordsDeleter
 - [ ] Disable editing primary key
 - [ ] Daily (at least) recreate db in demo page
 - [ ] ?Maybe we can get some interesting infos from db schema?
