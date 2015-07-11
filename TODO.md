@@ -69,8 +69,8 @@
    - [x] Get rid of all inline values from sqls
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] Bundling
-   - [ ] **Remove ImageResizer dependency**
-   - [ ] IEntityFilters should be initialized by factory
+   - [ ] Remove ImageResizer dependency
+   - [ ] **IEntityFilters should be initialized by factory**
    - [x] Column names should always be decorated with '[]'
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
 
