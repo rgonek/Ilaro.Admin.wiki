@@ -62,7 +62,7 @@
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Refactor
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
-   - [ ] **Move logic from EntityController to EntityService**
+   - [x] Move logic from EntityController to EntityService
    - [ ] Completely remove Massive (there are only read methods left)
    - [x] IEntityFilters should generate sql with parameters
    - [x] Get rid of all inline values from sqls
@@ -70,7 +70,7 @@
    - [ ] Bundling
    - [ ] Remove ImageResizer dependency
    - [ ] IEntityFilters should be initialized by factory
-   - [ ] Column names should always be decorated with '[]'
+   - [ ] **Column names should always be decorated with '[]'**
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
 
 Explanation:
