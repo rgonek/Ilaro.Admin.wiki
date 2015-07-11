@@ -60,6 +60,7 @@
 - [ ] Daily (at least) recreate db in demo page
 - [ ] ?Maybe we can get some interesting infos from db schema?
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
+- [ ] Logging
 - [ ] Refactor
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
    - [x] Move logic from EntityController to EntityService
@@ -70,7 +71,7 @@
    - [ ] Bundling
    - [ ] Remove ImageResizer dependency
    - [ ] IEntityFilters should be initialized by factory
-   - [ ] **Column names should always be decorated with '[]'**
+   - [x] Column names should always be decorated with '[]'
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
 
 Explanation:
