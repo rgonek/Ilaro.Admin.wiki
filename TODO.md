@@ -60,7 +60,7 @@
 - [ ] Daily (at least) recreate db in demo page
 - [ ] ?Maybe we can get some interesting infos from db schema?
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
-- [ ] **Logging**
+- [x] Logging
 - [ ] Refactor
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
    - [x] Move logic from EntityController to EntityService
@@ -69,7 +69,7 @@
    - [x] Get rid of all inline values from sqls
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] Bundling
-   - [ ] Remove ImageResizer dependency
+   - [ ] **Remove ImageResizer dependency**
    - [ ] IEntityFilters should be initialized by factory
    - [x] Column names should always be decorated with '[]'
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
