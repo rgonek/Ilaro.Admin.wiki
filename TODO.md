@@ -60,7 +60,7 @@
 - [ ] Daily (at least) recreate db in demo page
 - [ ] ?Maybe we can get some interesting infos from db schema?
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
-- [ ] Logging
+- [ ] **Logging**
 - [ ] Refactor
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
    - [x] Move logic from EntityController to EntityService
