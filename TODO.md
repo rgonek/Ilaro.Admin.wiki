@@ -1,3 +1,4 @@
+## v1
 - [ ] Entities changes
    - [ ] Write sql command text in change description as option
    - [ ] Changes for a specific record
@@ -11,33 +12,10 @@
 - [ ] Views
    - [ ] Better layout
    - [ ] Default sorting and filtering
-   - [ ] Changing visibility of columns (connected with saving views in cookie) _(v2)_
-   - [ ] Saving sortings, filterings and etc. in cookie (as option) _(v2)_
-      - [ ] Ability to choose between saved views, for example "pending orders", "shipped orders"
-   - [ ] Wizard form _(v2)_
    - [ ] More filters
       - [ ] Custom date range in DateTimeEntityFilter
    - [ ] Multi columns sorting
-   - [ ] Export data _(v2)_
-      - [ ] Formats
-         - [ ] csv
-         - [ ] excel
-         - [ ] xml
-         - [ ] json
-      - [ ] Columns
-         - [ ] all
-         - [ ] visible
-         - [ ] selected
-      - [ ] Records
-         - [ ] all
-         - [ ] filtered
-         - [ ] from current page
-   - [ ] Import data _(v2)_
-   - [ ] Ajax _(v2)_
-- [ ] Privileges _(v2)_
-   - [ ] blocking access to some entities (or actions) depending on roles
 - [ ] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
-- [ ] Full text search _(v2)_
 - [x] Composite keys
    - [ ] Tests needed
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
@@ -74,6 +52,32 @@
    - [ ] **IEntityFilters should be initialized by factory**
    - [x] Column names should always be decorated with '[]'
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
+
+## v2
+- [ ] Views
+   - [ ] Changing visibility of columns (connected with saving views in cookie)
+   - [ ] Saving sortings, filterings and etc. in cookie (as option)
+      - [ ] Ability to choose between saved views, for example "pending orders", "shipped orders"
+   - [ ] Wizard form
+   - [ ] Export data
+      - [ ] Formats
+         - [ ] csv
+         - [ ] excel
+         - [ ] xml
+         - [ ] json
+      - [ ] Columns
+         - [ ] all
+         - [ ] visible
+         - [ ] selected
+      - [ ] Records
+         - [ ] all
+         - [ ] filtered
+         - [ ] from current page
+   - [ ] Import data
+   - [ ] Ajax
+- [ ] Privileges
+   - [ ] blocking access to some entities (or actions) depending on roles
+- [ ] Full text search
 
 Explanation:
 - [x] task => done
