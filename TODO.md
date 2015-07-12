@@ -38,7 +38,7 @@
    - [ ] blocking access to some entities (or actions) depending on roles
 - [ ] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
 - [ ] Full text search _(v2)_
-- [ ] Composite keys
+- [ ] **Composite keys**
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Entity validation
 - [ ] **Code is almost untested, but should be**
@@ -64,12 +64,12 @@
 - [ ] Refactor
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
    - [x] Move logic from EntityController to EntityService
-   - [ ] Completely remove Massive (there are only read methods left)
+   - [ ] **Completely remove Massive (there are only read methods left)**
    - [x] IEntityFilters should generate sql with parameters
    - [x] Get rid of all inline values from sqls
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] Bundling
-   - [ ] Remove ImageResizer dependency
+   - [ ] **Remove ImageResizer dependency**
    - [ ] **IEntityFilters should be initialized by factory**
    - [x] Column names should always be decorated with '[]'
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
