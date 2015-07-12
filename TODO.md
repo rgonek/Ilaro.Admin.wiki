@@ -37,7 +37,6 @@
    - [ ] RecordsDeleter
 - [x] Disable editing primary key
 - [ ] Daily (at least) recreate db in demo page
-- [ ] ?Maybe we can get some interesting infos from db schema?
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [x] Logging
 - [ ] Refactor
@@ -78,6 +77,7 @@
 - [ ] Privileges
    - [ ] blocking access to some entities (or actions) depending on roles
 - [ ] Full text search
+- [ ] ?Maybe we can get some interesting infos from db schema?
 
 Explanation:
 - [x] task => done
