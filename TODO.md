@@ -2,7 +2,7 @@
 - [ ] Entities changes
    - [ ] Write sql command text in change description as option
    - [ ] Changes for a specific record
-- [ ] Upload files
+- [ ] **Upload files**
    - [ ] Handle file upload on create and edit
       - [ ] Delete old files on edit
    - [ ] Delete files on delete
