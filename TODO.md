@@ -57,7 +57,7 @@
    - [x] RecordsUpdater
    - [ ] RecordsHierarchy
    - [ ] RecordsDeleter
-- [ ] **Disable editing primary key**
+- [x] Disable editing primary key
 - [ ] Daily (at least) recreate db in demo page
 - [ ] ?Maybe we can get some interesting infos from db schema?
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
