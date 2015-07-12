@@ -42,7 +42,7 @@
    - [ ] Tests needed
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Entity validation
-- [ ] **Code is almost untested, but should be**
+- [ ] **Tests**
    - [x] Filters
    - [x] RecordsSource
       - [x] Filtering
