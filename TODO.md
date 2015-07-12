@@ -38,7 +38,8 @@
    - [ ] blocking access to some entities (or actions) depending on roles
 - [ ] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
 - [ ] Full text search _(v2)_
-- [ ] **Composite keys**
+- [x] Composite keys
+   - [ ] Tests needed
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Entity validation
 - [ ] **Code is almost untested, but should be**
