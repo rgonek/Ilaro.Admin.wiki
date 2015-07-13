@@ -16,11 +16,34 @@
       - [ ] Custom date range in DateTimeEntityFilter
    - [ ] Multi columns sorting
 - [ ] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
-- [x] Composite keys
-   - [ ] Tests needed
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Entity validation
 - [ ] **Tests**
+   - [ ] Composite key
+   - [ ] RecordsHierarchy
+   - [ ] RecordsDeleter
+- [ ] Daily (at least) recreate db in demo page
+- [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
+- [ ] Callbacks
+   - [ ] Inserted
+   - [ ] Updated
+   - [ ] Deleted
+   - [ ] BeforeSave
+   - [ ] BeforeDelete
+- [ ] DB
+   - [ ] MySQL
+   - [ ] SQLite
+   - [ ] PostgreSQL
+- [ ] Refactor
+   - [ ] **Completely remove Massive (there are only read methods left)**
+   - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
+   - [ ] Bundling
+   - [ ] **Remove ImageResizer dependency**
+   - [ ] **IEntityFilters should be initialized by factory**
+
+### v1 - done list
+- [x] Composite keys
+- [x] Tests
    - [x] Filters
    - [x] RecordsSource
       - [x] Filtering
@@ -33,33 +56,15 @@
    - [x] DbCommandExecutor
    - [x] RecordsCreator
    - [x] RecordsUpdater
-   - [ ] RecordsHierarchy
-   - [ ] RecordsDeleter
 - [x] Disable editing primary key
-- [ ] Daily (at least) recreate db in demo page
-- [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [x] Logging
-- [ ] Callbacks
-   - [ ] Inserted
-   - [ ] Updated
-   - [ ] Deleted
-   - [ ] BeforeSave
-   - [ ] BeforeDelete
-- [ ] DB
+- [x] DB
    - [x] SQL Server
-   - [ ] MySQL
-   - [ ] SQLite
-   - [ ] PostgreSQL
-- [ ] Refactor
+- [x] Refactor
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
    - [x] Move logic from EntityController to EntityService
-   - [ ] **Completely remove Massive (there are only read methods left)**
    - [x] IEntityFilters should generate sql with parameters
    - [x] Get rid of all inline values from sqls
-   - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
-   - [ ] Bundling
-   - [ ] **Remove ImageResizer dependency**
-   - [ ] **IEntityFilters should be initialized by factory**
    - [x] Column names should always be decorated with '[]'
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
 
@@ -88,7 +93,8 @@
 - [ ] Privileges
    - [ ] blocking access to some entities (or actions) depending on roles
 - [ ] Full text search
-- [ ] ?Maybe we can get some interesting infos from db schema?
+- [ ] ?Maybe we can get some interesting informations from db schema?
+- [ ] The current approach is create one page for one entity, but I see cases when multiple pages for one entity will be nice addition.
 
 Explanation:
 - [x] task => done
