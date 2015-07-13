@@ -39,6 +39,12 @@
 - [ ] Daily (at least) recreate db in demo page
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [x] Logging
+- [ ] Callbacks
+   - [ ] Inserted
+   - [ ] Updated
+   - [ ] Deleted
+   - [ ] BeforeSave
+   - [ ] BeforeDelete
 - [ ] DB
    - [x] SQL Server
    - [ ] MySQL
