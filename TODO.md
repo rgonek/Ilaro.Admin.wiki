@@ -39,6 +39,11 @@
 - [ ] Daily (at least) recreate db in demo page
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [x] Logging
+- [ ] DB
+   - [x] SQL Server
+   - [ ] MySQL
+   - [ ] SQLite
+   - [ ] PostgreSQL
 - [ ] Refactor
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
    - [x] Move logic from EntityController to EntityService
