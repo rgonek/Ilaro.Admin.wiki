@@ -6,6 +6,8 @@
    - [ ] Handle file upload on create and edit
       - [ ] Delete old files on edit
    - [ ] Delete files on delete
+   - [ ] Setting file name extensions
+   - [ ] Uploading gifs
    - [ ] File names
       - [ ] Predefined format for property
       - [ ] User input
