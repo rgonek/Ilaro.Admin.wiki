@@ -24,6 +24,7 @@
    - [ ] Composite key
    - [ ] RecordsHierarchy
    - [ ] RecordsDeleter
+   - [ ] File upload
 - [ ] Daily (at least) recreate db in demo page
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Many to Many
