@@ -38,6 +38,7 @@
    - [ ] MySQL
    - [ ] SQLite
    - [ ] PostgreSQL
+- [ ] Localization
 - [ ] Refactor
    - [ ] **Completely remove Massive (there are only read methods left)**
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
