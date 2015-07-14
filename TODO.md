@@ -9,7 +9,7 @@
    - [ ] Setting file name extensions
    - [ ] Uploading gifs
    - [ ] File names
-      - [ ] Predefined format for property
+      - [ ] Predefined name format
       - [ ] User input
 - [ ] Views
    - [ ] Better layout
