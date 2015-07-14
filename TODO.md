@@ -3,9 +3,9 @@
    - [ ] Write sql command text in change description as option
    - [ ] Changes for a specific record
 - [ ] **Upload files**
-   - [ ] Handle file upload on create and edit
-      - [ ] Delete old files on edit
-   - [ ] Delete files on delete
+   - [x] Handle file upload on create and edit
+      - [x] Delete old files on edit
+   - [x] Delete files on delete
    - [ ] Setting file name extensions
    - [ ] Uploading gifs
    - [ ] File names
@@ -42,6 +42,7 @@
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] Bundling
    - [ ] **Remove ImageResizer dependency**
+      - [x] ImageResizer usage extracted to IResizingImages implementation
    - [ ] **IEntityFilters should be initialized by factory**
 
 ### v1 - done list
