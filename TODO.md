@@ -16,6 +16,7 @@
    - [ ] Default sorting and filtering
    - [ ] More filters
       - [ ] Custom date range in DateTimeEntityFilter
+      - [ ] NumberEntityFilter
    - [ ] Multi columns sorting
 - [ ] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
