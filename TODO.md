@@ -82,6 +82,7 @@
    - [ ] Saving sortings, filterings and etc. in cookie (as option)
       - [ ] Ability to choose between saved views, for example "pending orders", "shipped orders"
    - [ ] Wizard form
+   - [ ] Inline edit
    - [ ] Export data
       - [ ] Formats
          - [ ] csv
