@@ -3,9 +3,6 @@
    - [ ] Write sql command text in change description as option
    - [ ] Changes for a specific record
 - [ ] **Upload files**
-   - [x] Handle file upload on create and edit
-      - [x] Delete old files on edit
-   - [x] Delete files on delete
    - [ ] Setting file name extensions
    - [ ] Uploading gifs
    - [ ] File names
@@ -51,6 +48,10 @@
    - [ ] **IEntityFilters should be initialized by factory**
 
 ### v1 - done list
+- [x] Upload files
+   - [x] Handle file upload on create and edit
+      - [x] Delete old files on edit
+   - [x] Delete files on delete
 - [x] Composite keys
 - [x] Tests
    - [x] Filters
