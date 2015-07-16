@@ -5,9 +5,6 @@
 - [ ] **Upload files**
    - [ ] Setting file name extensions
    - [ ] Uploading gifs
-   - [ ] File names
-      - [ ] Predefined name format
-      - [ ] User input
 - [ ] Views
    - [ ] Better layout
    - [ ] Default sorting and filtering
@@ -53,6 +50,7 @@
    - [x] Handle file upload on create and edit
       - [x] Delete old files on edit
    - [x] Delete files on delete
+   - [x] User input file name
 - [x] Composite keys
 - [x] Tests
    - [x] Filters
