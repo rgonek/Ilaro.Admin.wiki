@@ -2,7 +2,7 @@
 - [ ] Entities changes
    - [ ] Write sql command text in change description as option
    - [ ] Changes for a specific record
-- [ ] **Upload files**
+- [ ] Upload files
    - [ ] Setting file name extensions
    - [ ] Uploading gifs
 - [ ] Views
@@ -15,6 +15,7 @@
 - [ ] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Entity validation
+   - [ ] File validation
 - [ ] **Tests**
    - [ ] Composite key
    - [ ] RecordsHierarchy
