@@ -46,6 +46,7 @@
    - [ ] **Remove ImageResizer dependency**
       - [x] ImageResizer usage extracted to IResizingImages implementation
    - [ ] **IEntityFilters should be initialized by factory**
+   - [ ] Remove labels from editor templates
 
 ### v1 - done list
 - [x] Upload files
