@@ -1,5 +1,5 @@
 ## v1
-- [ ] Entities changes
+- [ ] **Entities changes**
    - [ ] Write sql command text in change description as option
    - [ ] Changes for a specific record
 - [ ] Upload files
@@ -36,12 +36,12 @@
    - [ ] PostgreSQL
 - [ ] Localization
 - [ ] Async
-- [ ] Update only changed properties
+- [ ] **Update only changed properties**
 - [ ] Refactor
-   - [ ] **Completely remove Massive (there are only read methods left)**
+   - [ ] Completely remove Massive (there are only read methods left)
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] Bundling
-   - [ ] **Remove ImageResizer dependency**
+   - [ ] Remove ImageResizer dependency
       - [x] ImageResizer usage extracted to IResizingImages implementation
    - [ ] **IEntityFilters should be initialized by factory**
    - [ ] Remove labels from editor templates
