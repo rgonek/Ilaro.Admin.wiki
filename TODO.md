@@ -8,6 +8,7 @@
    - [ ] Multi columns sorting
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] **Entity validation**
+   - [x] Compare validation
    - [ ] File validation
 - [ ] **Tests**
    - [ ] Composite key
