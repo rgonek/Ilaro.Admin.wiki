@@ -36,7 +36,6 @@
    - [ ] PostgreSQL
 - [ ] Localization
 - [ ] Async
-- [ ] **Update only changed properties**
 - [ ] Refactor
    - [ ] Completely remove Massive (there are only read methods left)
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
@@ -70,6 +69,7 @@
 - [x] Logging
 - [x] DB
    - [x] SQL Server
+- [x] Update only changed properties
 - [x] Refactor
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
    - [x] Move logic from EntityController to EntityService
