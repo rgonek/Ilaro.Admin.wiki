@@ -19,16 +19,6 @@
 - [ ] Daily (at least) recreate db in demo page
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Many to Many
-- [ ] Callbacks
-   - [ ] Inserted
-   - [ ] Updated
-   - [ ] Deleted
-   - [ ] BeforeSave
-   - [ ] BeforeDelete
-- [ ] DB
-   - [ ] MySQL
-   - [ ] SQLite
-   - [ ] PostgreSQL
 - [ ] Localization
 - [ ] Async
 - [ ] Refactor
@@ -102,6 +92,16 @@
    - [ ] Ajax
 - [ ] Privileges
    - [ ] blocking access to some entities (or actions) depending on roles
+- [ ] Callbacks
+   - [ ] Inserted
+   - [ ] Updated
+   - [ ] Deleted
+   - [ ] BeforeSave
+   - [ ] BeforeDelete
+- [ ] DB
+   - [ ] MySQL
+   - [ ] SQLite
+   - [ ] PostgreSQL
 - [ ] Full text search
 - [ ] ?Maybe we can get some interesting informations from db schema?
 - [ ] The current approach is create one page for one entity, but I see cases when multiple pages for one entity will be nice addition.
