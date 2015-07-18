@@ -7,9 +7,6 @@
       - [ ] NumberEntityFilter
    - [ ] Multi columns sorting
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
-- [ ] **Entity validation**
-   - [x] Compare validation
-   - [ ] File validation
 - [ ] **Tests**
    - [ ] Composite key
    - [ ] RecordsHierarchy
@@ -31,6 +28,9 @@
 - [x] Entities changes
    - [x] Changes description
    - [x] Changes for a specific record
+- [x] Entity validation
+   - [x] Compare validation
+   - [x] File validation
 - [x] Upload files
    - [x] Handle file upload on create and edit
       - [x] Delete old files on edit
