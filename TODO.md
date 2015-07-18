@@ -1,10 +1,4 @@
 ## v1
-- [ ] **Entities changes**
-   - [x] Changes description
-   - [ ] Changes for a specific record
-- [ ] Upload files
-   - [ ] Setting file name extensions
-   - [ ] Uploading gifs
 - [ ] Views
    - [ ] Better layout
    - [ ] Default sorting and filtering
@@ -37,15 +31,15 @@
 - [ ] Localization
 - [ ] Async
 - [ ] Refactor
-   - [ ] Completely remove Massive (there are only read methods left)
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] Bundling
-   - [ ] Remove ImageResizer dependency
-      - [x] ImageResizer usage extracted to IResizingImages implementation
    - [ ] **IEntityFilters should be initialized by factory**
    - [ ] Remove labels from editor templates
 
 ### v1 - done list
+- [x] Entities changes
+   - [x] Changes description
+   - [x] Changes for a specific record
 - [x] Upload files
    - [x] Handle file upload on create and edit
       - [x] Delete old files on edit
@@ -80,6 +74,9 @@
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
 
 ## v2
+- [ ] Upload files
+   - [ ] Setting file name extensions
+   - [ ] Uploading gifs
 - [ ] Views
    - [ ] Changing visibility of columns (connected with saving views in cookie)
    - [ ] Saving sortings, filterings and etc. in cookie (as option)
@@ -107,6 +104,9 @@
 - [ ] Full text search
 - [ ] ?Maybe we can get some interesting informations from db schema?
 - [ ] The current approach is create one page for one entity, but I see cases when multiple pages for one entity will be nice addition.
+- [ ] Refactor
+   - [ ] Completely remove Massive (there are only read methods left)
+   - [ ] Remove ImageResizer dependency
 
 Explanation:
 - [x] task => done
