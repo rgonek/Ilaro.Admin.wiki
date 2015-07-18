@@ -1,6 +1,6 @@
 ## v1
 - [ ] **Entities changes**
-   - [ ] Write sql command text in change description as option
+   - [x] Changes description
    - [ ] Changes for a specific record
 - [ ] Upload files
    - [ ] Setting file name extensions
@@ -12,7 +12,6 @@
       - [ ] Custom date range in DateTimeEntityFilter
       - [ ] NumberEntityFilter
    - [ ] Multi columns sorting
-- [ ] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Entity validation
    - [ ] File validation
@@ -53,6 +52,7 @@
    - [x] Delete files on delete
    - [x] User input file name
 - [x] Composite keys
+- [x] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
 - [x] Tests
    - [x] Filters
    - [x] RecordsSource
