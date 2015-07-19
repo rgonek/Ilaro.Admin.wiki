@@ -16,7 +16,6 @@
 - [ ] Daily (at least) recreate db in demo page
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Many to Many
-- [ ] **Localization**
 - [ ] Async
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
@@ -90,6 +89,7 @@
          - [ ] from current page
    - [ ] Import data
    - [ ] Ajax
+- [ ] Localization
 - [ ] Privileges
    - [ ] blocking access to some entities (or actions) depending on roles
 - [ ] Callbacks
