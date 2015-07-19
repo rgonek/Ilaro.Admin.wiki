@@ -20,7 +20,7 @@
 - [ ] Async
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
-   - [ ] Bundling
+   - [ ] **Bundling**
    - [ ] **IEntityFilters should be initialized by factory**
    - [ ] Remove labels from editor templates
 
