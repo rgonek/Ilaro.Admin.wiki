@@ -16,7 +16,7 @@
 - [ ] Daily (at least) recreate db in demo page
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Many to Many
-- [ ] Localization
+- [ ] **Localization**
 - [ ] Async
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
