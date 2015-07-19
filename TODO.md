@@ -20,7 +20,6 @@
 - [ ] Async
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
-   - [ ] **Bundling**
    - [ ] **IEntityFilters should be initialized by factory**
    - [ ] Remove labels from editor templates
 
@@ -63,6 +62,7 @@
    - [x] Get rid of all inline values from sqls
    - [x] Column names should always be decorated with '[]'
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
+   - [x] Bundling
 
 ## v2
 - [ ] Upload files
