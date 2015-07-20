@@ -17,6 +17,7 @@
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Many to Many
 - [ ] Async
+- [ ] Move to .NET 5 (MVC 6)
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] **IEntityFilters should be initialized by factory**
