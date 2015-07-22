@@ -2,7 +2,7 @@
 - [ ] Views
    - [ ] Better layout
    - [ ] Default sorting and filtering
-   - [ ] More filters
+   - [ ] **More filters**
       - [ ] Custom date range in DateTimeEntityFilter
       - [ ] NumberEntityFilter
    - [ ] Multi columns sorting
@@ -20,7 +20,6 @@
 - [ ] Move to .NET 5 (MVC 6)
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
-   - [ ] **IEntityFilters should be initialized by factory**
    - [ ] Remove labels from editor templates
 
 ### v1 - done list
@@ -63,6 +62,7 @@
    - [x] Column names should always be decorated with '[]'
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
    - [x] Bundling
+   - [x] IEntityFilters should be initialized by factory
 
 ## v2
 - [ ] Upload files
