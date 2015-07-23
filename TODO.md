@@ -24,7 +24,7 @@
    - [ ] **Remove labels from editor templates**
    - [ ] **Resolving filter**
       - [ ] Must resolve best matching type
-      - [ ] Work well with enums
+      - [x] Work well with enums
 
 ### v1 - done list
 - [x] Entities changes
