@@ -3,8 +3,9 @@
    - [ ] Better layout
    - [ ] Default sorting and filtering
    - [ ] **More filters**
-      - [ ] Custom date range in DateTimeEntityFilter
-      - [ ] NumberEntityFilter
+      - [x] Custom date range in DateTimeEntityFilter
+      - [ ] Number filter
+      - [ ] String filter
    - [ ] Multi columns sorting
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] **Tests**
@@ -20,7 +21,10 @@
 - [ ] Move to .NET 5 (MVC 6)
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
-   - [ ] Remove labels from editor templates
+   - [ ] **Remove labels from editor templates**
+   - [ ] Resolving filter
+      - [ ] Must resolve best matching type
+      - [ ] Work well with enums
 
 ### v1 - done list
 - [x] Entities changes
