@@ -22,7 +22,7 @@
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] **Remove labels from editor templates**
-   - [ ] Resolving filter
+   - [ ] **Resolving filter**
       - [ ] Must resolve best matching type
       - [ ] Work well with enums
 
