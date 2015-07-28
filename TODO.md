@@ -2,10 +2,6 @@
 - [ ] Views
    - [ ] Better layout
    - [ ] Default sorting and filtering
-   - [ ] **More filters**
-      - [x] Custom date range in DateTimeEntityFilter
-      - [ ] Number filter
-      - [x] String filter
    - [ ] Multi columns sorting
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] **Tests**
@@ -24,6 +20,11 @@
    - [ ] Hierarchy source: use where in syntax
 
 ### v1 - done list
+- [x] Views
+   - [x] More filters
+      - [x] Custom date range in DateTimeEntityFilter
+      - [x] Number filter
+      - [x] String filter
 - [x] Entities changes
    - [x] Changes description
    - [x] Changes for a specific record
