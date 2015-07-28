@@ -5,7 +5,7 @@
    - [ ] **More filters**
       - [x] Custom date range in DateTimeEntityFilter
       - [ ] Number filter
-      - [ ] String filter
+      - [x] String filter
    - [ ] Multi columns sorting
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] **Tests**
