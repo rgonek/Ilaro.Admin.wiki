@@ -22,9 +22,6 @@
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] **Remove labels from editor templates**
-   - [ ] **Resolving filter**
-      - [ ] Must resolve best matching type
-      - [x] Work well with enums
 
 ### v1 - done list
 - [x] Entities changes
@@ -67,6 +64,9 @@
    - [x] Remove GetChangesRecords, use GetRecords instead, with new IEntityFilter
    - [x] Bundling
    - [x] IEntityFilters should be initialized by factory
+   - [x] Resolving filter
+      - [x] Must resolve best matching type
+      - [x] Work well with enums
 
 ## v2
 - [ ] Upload files
