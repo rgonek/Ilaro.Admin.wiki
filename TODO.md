@@ -18,7 +18,6 @@
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Many to Many
 - [ ] Async
-- [ ] Move to .NET 5 (MVC 6)
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] **Remove labels from editor templates**
@@ -110,6 +109,7 @@
 - [ ] Full text search
 - [ ] ?Maybe we can get some interesting informations from db schema?
 - [ ] The current approach is create one page for one entity, but I see cases when multiple pages for one entity will be nice addition.
+- [ ] Move to .NET 5 (MVC 6)
 - [ ] Refactor
    - [ ] Completely remove Massive (there are only read methods left)
    - [ ] Remove ImageResizer dependency
