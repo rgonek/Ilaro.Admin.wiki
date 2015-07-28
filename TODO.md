@@ -21,6 +21,7 @@
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] **Remove labels from editor templates**
+   - [ ] Hierarchy source: use where in syntax
 
 ### v1 - done list
 - [x] Entities changes
