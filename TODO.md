@@ -16,7 +16,6 @@
 - [ ] Async
 - [ ] Refactor
    - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
-   - [ ] **Remove labels from editor templates**
    - [ ] Hierarchy source: use where in syntax
 
 ### v1 - done list
@@ -68,6 +67,7 @@
    - [x] Resolving filter
       - [x] Must resolve best matching type
       - [x] Work well with enums
+   - [x] Remove labels from editor templates
 
 ## v2
 - [ ] Upload files
