@@ -10,7 +10,6 @@
    - [ ] RecordsDeleter
    - [ ] File upload
    - [ ] Default values
-- [ ] Daily (at least) recreate db in demo page
 - [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Many to Many
 - [ ] Async
@@ -55,6 +54,7 @@
 - [x] DB
    - [x] SQL Server
 - [x] Update only changed properties
+- [x] Daily (at least) recreate db in demo page
 - [x] Refactor
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
    - [x] Move logic from EntityController to EntityService
