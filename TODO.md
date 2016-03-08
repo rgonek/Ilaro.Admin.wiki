@@ -10,7 +10,6 @@
    - [ ] RecordsDeleter
    - [ ] File upload
    - [ ] Default values
-- [ ] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [ ] Many to Many
 - [ ] Async
 - [ ] Refactor
@@ -36,6 +35,7 @@
    - [x] User input file name
 - [x] Composite keys
 - [x] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
+- [x] New way of registering Entities (for example by namespace, or by inherited type etc.)
 - [x] Tests
    - [x] Filters
    - [x] RecordsSource
