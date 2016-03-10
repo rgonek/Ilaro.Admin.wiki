@@ -13,7 +13,6 @@
 - [ ] Many to Many
 - [ ] Async
 - [ ] Refactor
-   - [ ] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [ ] Hierarchy source: use where in syntax
 
 ### v1 - done list
@@ -56,6 +55,7 @@
 - [x] Update only changed properties
 - [x] Daily (at least) recreate db in demo page
 - [x] Refactor
+   - [x] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
    - [x] Move logic from EntityController to EntityService
    - [x] IEntityFilters should generate sql with parameters
