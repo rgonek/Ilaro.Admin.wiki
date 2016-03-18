@@ -5,6 +5,7 @@
    - [ ] Multi columns sorting
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Entity configuration in separate class
+- [ ] T4 template for generating Templates class
 - [ ] Tests
    - [ ] Composite key
    - [ ] RecordsHierarchy
