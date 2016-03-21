@@ -4,8 +4,6 @@
    - [ ] Default sorting and filtering
    - [ ] Multi columns sorting
 - [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
-- [ ] Entity configuration in separate class
-- [ ] T4 template for generating Templates class
 - [ ] Tests
    - [ ] Composite key
    - [ ] RecordsHierarchy
@@ -34,6 +32,8 @@
       - [x] Delete old files on edit
    - [x] Delete files on delete
    - [x] User input file name
+- [x] Entity configuration in separate class
+- [x] T4 template for generating Templates class
 - [x] Composite keys
 - [x] Defaults values (for example we can autmatic update CreateTime property, or LastEditTime)
 - [x] New way of registering Entities (for example by namespace, or by inherited type etc.)
