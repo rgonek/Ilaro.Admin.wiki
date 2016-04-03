@@ -3,7 +3,6 @@
    - [ ] Better layout
    - [ ] Default sorting and filtering
    - [ ] Multi columns sorting
-- [ ] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [ ] Tests
    - [ ] Composite key
    - [ ] RecordsHierarchy
@@ -32,6 +31,7 @@
       - [x] Delete old files on edit
    - [x] Delete files on delete
    - [x] User input file name
+- [x] On delete record page, display option what to do with related records (nothing, set to null, cascade delete)
 - [x] Entity configuration in separate class
 - [x] T4 template for generating Templates class
 - [x] Composite keys
