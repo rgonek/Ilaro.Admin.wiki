@@ -6,13 +6,11 @@
 - [ ] Tests
    - [ ] Composite key
    - [ ] RecordsHierarchy
-   - [ ] RecordsDeleter
    - [ ] File upload
    - [ ] Default values
 - [ ] Many to Many
 - [ ] Async
 - [ ] Refactor
-   - [ ] Hierarchy source: use where in syntax
 
 ### v1 - done list
 - [x] Views
@@ -50,6 +48,7 @@
    - [x] DbCommandExecutor
    - [x] RecordsCreator
    - [x] RecordsUpdater
+   - [x] RecordsDeleter
 - [x] Disable editing primary key
 - [x] Logging
 - [x] DB
@@ -70,6 +69,7 @@
       - [x] Must resolve best matching type
       - [x] Work well with enums
    - [x] Remove labels from editor templates
+   - [x] Hierarchy source: use where in syntax
 
 ## v2
 - [ ] Upload files
