@@ -10,7 +10,6 @@
    - [ ] Default values
 - [ ] Many to Many
 - [ ] Async
-- [ ] Refactor
 
 ### v1 - done list
 - [x] Views
