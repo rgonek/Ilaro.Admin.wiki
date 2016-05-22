@@ -1,18 +1,15 @@
 ## v1
 - [ ] Views
    - [ ] Better layout
-   - [ ] Default sorting and filtering
-   - [ ] Multi columns sorting
 - [ ] Tests
    - [ ] Composite key
    - [ ] RecordsHierarchy
    - [ ] File upload
    - [ ] Default values
-- [ ] Many to Many
-- [ ] Async
 
 ### v1 - done list
 - [x] Views
+   - [x] Default sorting and filtering
    - [x] More filters
       - [x] Custom date range in DateTimeEntityFilter
       - [x] Number filter
@@ -54,6 +51,7 @@
    - [x] SQL Server
 - [x] Update only changed properties
 - [x] Daily (at least) recreate db in demo page
+- [x] Many to Many
 - [x] Refactor
    - [x] Entire AdminInitialisation is static, I must found better way to store entity infos
    - [x] Move entity.ClearPropertiesValues() to ActionFilterAttribute
@@ -75,6 +73,7 @@
    - [ ] Setting file name extensions
    - [ ] Uploading gifs
 - [ ] Views
+   - [ ] Multi columns sorting
    - [ ] Changing visibility of columns (connected with saving views in cookie)
    - [ ] Saving sortings, filterings and etc. in cookie (as option)
       - [ ] Ability to choose between saved views, for example "pending orders", "shipped orders"
@@ -109,6 +108,7 @@
    - [ ] MySQL
    - [ ] SQLite
    - [ ] PostgreSQL
+- [ ] Async
 - [ ] Full text search
 - [ ] ?Maybe we can get some interesting informations from db schema?
 - [ ] The current approach is create one page for one entity, but I see cases when multiple pages for one entity will be nice addition.
