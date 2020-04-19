@@ -187,4 +187,4 @@ Entity<Customer>.Add().SetDisplayName("Customer", "Customers");
 ***
 
 #### Validation
-Validation can only be setted by attributes. It is a default ASP MVC validation.
+Validation of data can only be done using [Data Annotations](https://docs.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations) on attributes of the Model. It relies on the native ASP.NET MVC implementation of Model validation.
