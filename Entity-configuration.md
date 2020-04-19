@@ -16,7 +16,7 @@ By default table name is a plural name of entity.
 
 > Product => Products
  
-In both cases schema is optional and if not setted it use default db schema.
+In both cases schema is optional and if not set it uses default db schema.
 
 _Attribute:_
 ```C#
