@@ -91,3 +91,15 @@ _Fluent:_
 ```C#
 
 ```
+
+***
+
+#### Nullable and Required Properties
+To make an attribute Nullable (not required), the underlying type has to be Nullable (notice the question mark after the type). 
+Apparently, there's no way to make property Nullable using _Fluent_ configuration.
+All properties that are not marked as Nullable are treated as Required in the View.
+
+_Attribute:_
+```C#
+public DateTime? ArrivalDate { get; set; }
+```
